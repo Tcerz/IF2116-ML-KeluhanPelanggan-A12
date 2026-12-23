@@ -1,0 +1,6 @@
+model,stratified_f1_mean,stratified_f1_std,stratified_bal_acc,group_f1_mean,group_f1_std
+Baseline: TF-IDF (Teks) + LR,0.1671,0.0002,0.2001,0.1761,0.0183
+K1: LR + Struktur,0.3021,0.0294,0.2801,0.2926,0.024
+K2: Multinomial NB + Struktur,0.2604,0.0262,0.3418,0.2125,0.0629
+K3: Linear SVM + Struktur,0.2904,0.0286,0.2735,0.3082,0.0281
+K4: Random Forest + Struktur,0.2095,0.0112,0.221,0.1761,0.0183

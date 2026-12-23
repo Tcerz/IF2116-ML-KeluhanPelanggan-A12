@@ -1,0 +1,11 @@
+model,train_time_s,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,mcc,roc_auc_macro,pr_auc_macro
+M3-Exp A: Original (Unigram TF-IDF + OHE),12.03,0.7253,0.2869,0.612,0.2869,0.3169,0.6413,0.1721,0.8299,0.4457
+M3-Exp B: Engineered (Bigram TF-IDF + OHE + Num),29.73,0.7257,0.2868,0.6368,0.2868,0.3165,0.6412,0.1732,0.8302,0.4493
+M3-Exp C: Selected (Original + Chi2 k=3000),12.57,0.7255,0.2838,0.6202,0.2838,0.3125,0.6407,0.1718,0.83,0.4462
+M3-Exp D: Engineered + Selected (Chi2 k=5000),20.14,0.7253,0.2775,0.6032,0.2775,0.303,0.6399,0.1699,0.8302,0.4426
+M4-NLP: BoW Unigram + MultinomialNB,2.45,0.2029,0.549,0.2962,0.549,0.1974,0.1791,0.1275,0.7711,0.2904
+M4-NLP: TF-IDF Unigram+Bigram + MultinomialNB,4.5,0.7007,0.4448,0.3528,0.4448,0.2893,0.6332,0.1413,0.8121,0.3708
+M4-NLP: TF-IDF Unigram+Bigram + LinearSVM,48.3,0.7254,0.2679,0.5795,0.2679,0.2885,0.6366,0.1654,,
+M4-Imbalance: LR + Balanced Weight,37.28,0.4729,0.6622,0.342,0.6622,0.348,0.5282,0.2673,0.8166,0.4163
+M4-Imbalance: LR + Sqrt-Balanced Weight,28.23,0.659,0.571,0.3625,0.571,0.3753,0.6515,0.2698,0.8266,0.4401
+M4-Ensemble: Voting Soft (LR sqrt-bal + NB),28.23,0.6835,0.5201,0.339,0.5201,0.3281,0.6606,0.2304,0.822,0.4111

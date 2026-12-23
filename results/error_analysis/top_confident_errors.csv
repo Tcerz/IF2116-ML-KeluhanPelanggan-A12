@@ -1,0 +1,26 @@
+Product,Issue,Company,y_true,y_pred,pred_confidence
+Credit reporting or other personal consumer reports,Problem with fraud alerts or security freezes,Experian Information Solutions Inc.,Closed with non-monetary relief,Closed with explanation,0.9510213953096289
+Credit card,Problem with a purchase shown on your statement,"CITIBANK, N.A.",Closed with explanation,Closed with monetary relief,0.9491371441524665
+"Money transfer, virtual currency, or money service",Other transaction problem,"Coinbase, Inc.",Closed with explanation,Closed with monetary relief,0.9472536546408713
+Credit card,Problem with a purchase shown on your statement,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.940675048704495
+Credit card,Problem when making payments,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.9376852169767851
+Checking or savings account,Managing an account,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.9301713132591108
+"Money transfer, virtual currency, or money service",Fraud or scam,"Block, Inc.",In progress,Closed with explanation,0.9208011241286889
+Credit reporting or other personal consumer reports,Incorrect information on your report,Experian Information Solutions Inc.,In progress,Closed with explanation,0.9195623954185917
+Credit card,Problem with a purchase shown on your statement,"BANK OF AMERICA, NATIONAL ASSOCIATION",In progress,Closed with monetary relief,0.9163028507926485
+Credit card,Problem with a purchase shown on your statement,"CITIBANK, N.A.",Closed with explanation,Closed with monetary relief,0.9147663998346275
+Credit reporting or other personal consumer reports,Incorrect information on your report,Experian Information Solutions Inc.,In progress,Closed with explanation,0.9127724597047558
+Credit reporting or other personal consumer reports,Incorrect information on your report,Experian Information Solutions Inc.,In progress,Closed with explanation,0.9120047565928163
+Credit reporting or other personal consumer reports,Incorrect information on your report,Experian Information Solutions Inc.,Closed with non-monetary relief,Closed with explanation,0.9120037359959112
+Credit reporting or other personal consumer reports,Incorrect information on your report,Experian Information Solutions Inc.,In progress,Closed with explanation,0.9119761552922456
+Credit card,Fees or interest,"CITIBANK, N.A.",Closed with explanation,Closed with monetary relief,0.9115649164920013
+Debt collection,Attempts to collect debt not owed,BARCLAYS BANK DELAWARE,In progress,Closed with explanation,0.9064393955885811
+Credit reporting or other personal consumer reports,Problem with a company's investigation into an existing problem,ENCORE CAPITAL GROUP INC.,Closed with non-monetary relief,Closed with explanation,0.90554142357444
+Credit card,Problem with a purchase shown on your statement,"CITIBANK, N.A.",Closed with explanation,Closed with monetary relief,0.9048797606954235
+Debt collection,Written notification about debt,ENCORE CAPITAL GROUP INC.,Closed with non-monetary relief,Closed with explanation,0.9045554753611758
+Credit card,"Advertising and marketing, including promotional offers","BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.903195129871533
+Checking or savings account,Managing an account,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.9017484631429843
+Prepaid card,Problem getting a card or closing an account,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.9013141065173285
+Credit card,Problem with a purchase shown on your statement,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.9004473427777924
+Checking or savings account,Problem with a lender or other company charging your account,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.8994300379259798
+Checking or savings account,Closing an account,"BANK OF AMERICA, NATIONAL ASSOCIATION",Closed with explanation,Closed with monetary relief,0.8970051068183876

@@ -1,0 +1,48 @@
+{
+  "project_id": "A12",
+  "repo_name": "IF2116-ML-KeluhanPelanggan-A12",
+  "title": "Prediksi Respons Perusahaan terhadap Pengaduan Konsumen CFPB Menggunakan TF-IDF dan Classical Machine Learning",
+  "members": [
+    {"name": "Fauzan Ramadhan Harahap", "nim": "231110937"},
+    {"name": "Eka Satria", "nim": "231111582"},
+    {"name": "Mhd. Hatami", "nim": "231111710"}
+  ],
+  "github_url": "https://github.com/Tcerz/IF2116-ML-KeluhanPelanggan-A12.git",
+  "random_state": 42,
+  "data": {
+    "raw_path": "data/raw/complaints.csv",
+    "n_rows_raw": 250000,
+    "n_rows_valid": 217812,
+    "split_ratios": {"train": 0.60, "validation": 0.20, "test": 0.20},
+    "n_train": 130686,
+    "n_val": 43563,
+    "n_test": 43563,
+    "target_col": "Company response to consumer",
+    "leaky_cols_dropped": ["Timely response?", "Company public response"]
+  },
+  "validation": {
+    "primary_metric": "f1_macro",
+    "supporting_metrics": ["accuracy", "balanced_accuracy", "mcc", "roc_auc_macro", "pr_auc_macro"],
+    "cv_scheme": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+    "stress_test_scheme": "GroupKFold(n_splits=5, groups=issue_group)"
+  },
+  "final_model": {
+    "algorithm": "LogisticRegression",
+    "class_weighting": "sqrt-balanced",
+    "ngram_range": [1, 2],
+    "max_features": 5000,
+    "min_df": 1,
+    "C": 1.0,
+    "test_metrics": {
+      "accuracy": 0.6603,
+      "balanced_accuracy": 0.5886,
+      "precision_macro": 0.3599,
+      "recall_macro": 0.5886,
+      "f1_macro": 0.3843,
+      "f1_weighted": 0.6516,
+      "mcc": 0.2704,
+      "roc_auc_macro": 0.8267,
+      "pr_auc_macro": 0.4391
+    }
+  }
+}

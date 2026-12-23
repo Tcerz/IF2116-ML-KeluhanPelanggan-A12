@@ -1,0 +1,8 @@
+{
+  "n_rows_raw": 250000,
+  "n_cols_raw": 16,
+  "duplicate_rows": 35,
+  "duplicate_ids": 2440,
+  "missing_target": 32188,
+  "non_null_narrative": 5920
+}

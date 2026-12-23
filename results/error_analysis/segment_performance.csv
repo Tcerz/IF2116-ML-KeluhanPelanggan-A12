@@ -1,0 +1,8 @@
+segment,n,accuracy,f1_macro
+Product: Credit reporting or other personal ,40103,0.6644,0.3268
+Product: Debt collection,1741,0.7019,0.3607
+Product: Credit card,511,0.3973,0.2733
+Product: Checking or savings account,478,0.4247,0.2334
+"Product: Money transfer, virtual currency, o",194,0.6186,0.3163
+has_narrative=0,42440,0.6607,0.3828
+has_narrative=1,1123,0.6474,0.3974

@@ -1,0 +1,11 @@
+kolom,peran,cramers_v
+Timely response?,Dikeluarkan (pasca-respons),0.7767
+Company,Kategorikal,0.529
+Sub-issue,Komponen teks,0.2424
+Issue,Komponen teks,0.2338
+Sub-product,Komponen teks,0.2216
+Company public response,Dikeluarkan (pasca-respons),0.2179
+Product,Komponen teks,0.2059
+Tags,Kategorikal,0.0598
+Submitted via,Kategorikal,0.048
+State,Kategorikal,0.039

@@ -1,0 +1,21 @@
+{
+  "lr": {
+    "best_cv_f1_macro": 0.3679,
+    "tune_time_s": 108.58,
+    "params": {
+      "prep__text__ngram_range": "(1, 2)",
+      "prep__text__min_df": 1,
+      "prep__text__max_features": 5000,
+      "clf__C": 1.0
+    }
+  },
+  "svm": {
+    "best_cv_f1_macro": 0.3807,
+    "tune_time_s": 188.4,
+    "params": {
+      "prep__text__ngram_range": "(1, 2)",
+      "prep__text__max_features": 15000,
+      "clf__C": 0.1
+    }
+  }
+}

@@ -1,0 +1,41 @@
+class,feature,coef
+Closed with explanation,"cat: Company_Nelnet, Inc.",0.9851
+Closed with explanation,"cat: Company_Early Warning Services, LLC",1.0025
+Closed with explanation,"cat: Company_Block, Inc.",1.0208
+Closed with explanation,"cat: Company_Westlake Services, LLC",1.1208
+Closed with explanation,"cat: Company_Fidelity National Information Services, Inc. (FNIS)",1.2239
+Closed with explanation,"cat: Company_Affirm Holdings, Inc",1.2418
+Closed with explanation,"cat: Company_I.C. System, Inc.",1.2714
+Closed with explanation,cat: Company_Experian Information Solutions Inc.,1.9283
+Closed with monetary relief,cat: Company_JPMORGAN CHASE & CO.,1.3789
+Closed with monetary relief,"cat: Company_Paypal Holdings, Inc",1.4545
+Closed with monetary relief,"cat: Company_SOFI TECHNOLOGIES, INC.",1.492
+Closed with monetary relief,cat: Company_Comerica,1.5594
+Closed with monetary relief,"cat: Company_BANK OF AMERICA, NATIONAL ASSOCIATION",1.6193
+Closed with monetary relief,"cat: Company_CITIBANK, N.A.",1.7008
+Closed with monetary relief,"cat: Company_Coinbase, Inc.",1.7113
+Closed with monetary relief,cat: Company_Atlanticus Services Corporation,2.0937
+Closed with non-monetary relief,"cat: Company_Spring Oaks Capital, LLC",1.7336
+Closed with non-monetary relief,"cat: Company_Sequium Asset Solutions, LLC",1.9041
+Closed with non-monetary relief,"cat: Company_TRANSUNION INTERMEDIATE HOLDINGS, INC.",1.9989
+Closed with non-monetary relief,"cat: Company_CBC Companies, Inc.",2.0486
+Closed with non-monetary relief,"cat: Company_Southwest Credit Systems, L.P.",2.1455
+Closed with non-monetary relief,"cat: Company_EQUIFAX, INC.",2.5624
+Closed with non-monetary relief,cat: Company_CL Holdings LLC,2.6049
+Closed with non-monetary relief,"cat: Company_Kriya Capital, LLC",2.6641
+In progress,cat: Company_Ocwen Financial Corporation,0.9307
+In progress,cat: Company_Self Financial Inc.,0.9723
+In progress,"cat: Company_Exeter Finance, LLC.",1.0973
+In progress,"cat: Company_Shellpoint Partners, LLC",1.2943
+In progress,cat: Company_LEXISNEXIS,1.4235
+In progress,"cat: Company_EQUIFAX, INC.",2.6484
+In progress,"cat: Company_TRANSUNION INTERMEDIATE HOLDINGS, INC.",3.1583
+In progress,cat: Company_Experian Information Solutions Inc.,3.5369
+Untimely response,"cat: Company_Waypoint Resource Group, LLC",2.8678
+Untimely response,cat: Company_infrequent_sklearn,2.9853
+Untimely response,cat: Company_LCI Acquisition Inc.,3.1137
+Untimely response,cat: Company_Solar Mosaic LLC,3.4197
+Untimely response,cat: Company_MOHELA,3.897
+Untimely response,cat: Company_TClub Inc,4.1787
+Untimely response,cat: Company_Rent Recovery Solutions,4.331
+Untimely response,cat: Company_Servicer under contract with Federal Student Aid,5.3639

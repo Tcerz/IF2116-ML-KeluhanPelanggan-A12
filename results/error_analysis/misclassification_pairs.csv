@@ -1,0 +1,19 @@
+y_true,y_pred,count
+Closed with explanation,Closed with non-monetary relief,6869
+Closed with non-monetary relief,Closed with explanation,3294
+In progress,Closed with explanation,2471
+In progress,Closed with non-monetary relief,978
+Closed with explanation,Closed with monetary relief,469
+Closed with explanation,Untimely response,355
+Closed with explanation,In progress,131
+Closed with non-monetary relief,In progress,66
+Closed with non-monetary relief,Closed with monetary relief,53
+In progress,Closed with monetary relief,32
+Closed with monetary relief,Closed with explanation,27
+Untimely response,Closed with explanation,25
+In progress,Untimely response,10
+Closed with non-monetary relief,Untimely response,7
+Closed with monetary relief,Untimely response,4
+Closed with monetary relief,Closed with non-monetary relief,3
+Untimely response,Closed with monetary relief,2
+Closed with monetary relief,In progress,1
