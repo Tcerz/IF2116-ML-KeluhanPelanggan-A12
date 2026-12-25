@@ -51,7 +51,46 @@ Model final terpilih adalah **Logistic Regression (`sqrt-balanced`, `C=1.0`, TF-
 ---
 
 ## Cara Instalasi & Menjalankan Eksperimen
+
+### A. Menjalankan Secara Lokal
 ```bash
 pip install -r requirements.txt
 ```
-Lihat panduan lengkap pada `reproducibility/run_instructions.md` untuk menjalankan kesembilan notebook secara berurutan.
+Pastikan berkas dataset `data/raw/complaints.csv` tersedia (lihat `data/README.md`), lalu jalankan notebook secara berurutan dari `notebooks/01_data_understanding.ipynb` hingga `notebooks/09_final_model_evaluation.ipynb`. Lihat panduan lengkap pada `reproducibility/run_instructions.md`.
+
+### B. Menjalankan di Google Colab (Direkomendasikan untuk Uji Coba Cepat)
+Karena kesembilan notebook saling bergantung (`src/` dan hasil antara di `data/processed/`, `experiments/`, `models/`), **jangan membuka file `.ipynb` secara terpisah tanpa meng-clone repositori**. Gunakan satu notebook Colab baru sebagai *runner* dan jalankan sel berikut secara berurutan:
+
+1. **Clone repositori & instal dependensi:**
+   ```python
+   !git clone https://github.com/Tcerz/IF2116-ML-KeluhanPelanggan-A12.git
+   %cd /content/IF2116-ML-KeluhanPelanggan-A12
+   !pip install -q -r requirements.txt
+   ```
+
+2. **Masukkan dataset `complaints.csv` ke `data/raw/`** *(dataset tidak ikut di GitHub karena ukuran file; pilih salah satu cara)*:
+   - **Cara 1 — Upload langsung dari komputer:**
+     ```python
+     from google.colab import files
+     import shutil
+     uploaded = files.upload()  # pilih file complaints.csv
+     shutil.move('complaints.csv', 'data/raw/complaints.csv')
+     ```
+   - **Cara 2 — Salin dari Google Drive** *(lebih cepat untuk file besar)*:
+     ```python
+     from google.colab import drive
+     drive.mount('/content/drive')
+     !cp "/content/drive/MyDrive/complaints.csv" data/raw/complaints.csv
+     ```
+
+3. **Jalankan seluruh pipeline (`01` s.d. `09`) secara berurutan:**
+   ```python
+   import subprocess, glob
+   for nb in sorted(glob.glob('notebooks/*.ipynb')):
+       print('Menjalankan:', nb)
+       subprocess.run(
+           ['jupyter', 'nbconvert', '--to', 'notebook', '--execute', '--inplace', nb],
+           check=True
+       )
+   ```
+   > **Catatan:** Jika ingin membuka dan menjalankan satu notebook tertentu secara manual di Colab (misal `09_final_model_evaluation.ipynb`), pastikan langkah 1–2 dan notebook `03_preprocessing.ipynb` sudah dijalankan lebih dulu, lalu tambahkan `%cd /content/IF2116-ML-KeluhanPelanggan-A12` di paling atas sel kode pertama agar impor modul `src/` dan path `data/` terbaca dengan benar.
